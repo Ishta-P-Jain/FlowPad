@@ -8,6 +8,10 @@ FlowPad is an AI-powered, local-first browser extension designed to provide stud
 
 🚧 Currently in development.
 
+### Phase 0 — extension foundation
+
+A minimal WXT + React + TypeScript proof of concept lives in [`apps/extension`](apps/extension/README.md). See its setup guide for local installation, the automated checks, and the fullscreen/cross-tab acceptance tests. The existing `dashboard/` directory contains the separate landing page.
+
 ## Overview
 
 Students frequently switch between educational videos, documentation, websites and separate note-taking applications while learning. Traditional note-taking tools often interrupt the learning experience, particularly when watching videos in full-screen mode or navigating between browser tabs.
